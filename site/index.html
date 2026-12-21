@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Handy Setup Guide | Offline voice typing in one sitting | Repo to Revenue</title>
+  <meta name="description" content="A step-by-step PDF guide to setting up Handy, the free open-source offline speech-to-text app for Windows, macOS, and Linux. Independent guide from Repo to Revenue.">
+  <meta name="theme-color" content="#06122c">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-tight-normal-400-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+  <!-- Pocketsflow embed. Keep this script once, after config.js. -->
+  <script src="https://app.pocketsflow.com/embed.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7.5 10.5L12 15l4.5-4.5M5 20h14"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v5.7c0 4.8-3.2 7.8-8 9.3-4.8-1.5-8-4.5-8-9.3V6l8-3z"/><path d="M8.5 12l2.4 2.4 4.6-4.8"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18V6L7.5 9.5H4z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></symbol>
+    <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M7 10h.01M11 10h.01M15 10h.01M7 14h10"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5M12 14.5v2.5"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 3v3.5M15 3v3.5M9 17.5V21M15 17.5V21M3 9h3.5M3 15h3.5M17.5 9H21M17.5 15H21"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.3l3.5 2"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22V5.5z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5A2.5 2.5 0 0 1 20 22V5.5z"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="M7.5 9.5l3 2.7-3 2.7M12.5 15h4"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 10v4"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4l11-11a2.8 2.8 0 0 0-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M4 7.5l8 6 8-6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Repo to Revenue, back to top">
+        <span class="brand-mark" aria-hidden="true">FY<i></i></span>
+        <span class="brand-text"><span>REPO TO REVENUE</span><small>FIELD GUIDE 01</small></span>
+      </a>
+      <nav class="header-nav" aria-label="Primary">
+        <a href="#what">What it is</a>
+        <a href="#inside">What's inside</a>
+        <a href="#preview">Preview</a>
+        <a href="#fit">Who it's for</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-primary btn-nav" href="#get-the-guide" data-checkout data-pocketsflow-checkout>
+        <span>Get the setup guide</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section--navy" aria-labelledby="hero-title">
+      <div class="grid-lines" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow--light hero-eyebrow"><span>REPO TO REVENUE</span><i></i> FIELD GUIDE 01</p>
+          <h1 id="hero-title">Stop typing<br>your emails.<em>Say it instead.</em></h1>
+          <p class="hero-lede">Handy is a free, open-source app that turns your voice into text in any app on your computer. This guide walks you through the whole setup, from the first download to a real offline test.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#get-the-guide" data-checkout data-pocketsflow-checkout>
+              <span>Get the setup guide</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </a>
+            <a class="text-link text-link--light" href="#inside">
+              See what's inside
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </a>
+          </div>
+          <ul class="hero-facts" aria-label="Guide facts">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg> One PDF</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg> About 20 to 30 minutes</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg> No account on this site</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-orbit"></div>
+          <div class="mock-window mock-window--hero">
+            <div class="mock-bar">
+              <div class="mock-dots"><span></span><span></span><span></span></div>
+              <span class="mono mock-path">NOTES / FOLLOW-UP</span>
+              <span class="mock-chip mock-chip--warn"><i></i> WI-FI OFF</span>
+            </div>
+            <div class="mock-email">
+              <div class="mock-meta"><span>TO</span><b>sarah@example.com</b></div>
+              <div class="mock-meta"><span>SUBJECT</span><b>Invoice and next steps</b></div>
+              <p class="mock-copy">Hi Sarah, the invoice is attached. I will send the revised timeline this afternoon.<span class="caret"></span></p>
+              <div class="mock-result"><svg class="icon"><use href="#i-check"></use></svg> Pasted from your voice</div>
+            </div>
+            <div class="mock-record">
+              <div class="mock-hold"><svg class="icon"><use href="#i-mic"></use></svg><span>HOLD TO TALK</span></div>
+              <div class="mock-wave">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <div class="mock-live"><span class="pulse"></span> RECORDING <b>00:04</b></div>
+            </div>
+          </div>
+
+          <div class="float-card float-card--model">
+            <span class="float-icon"><svg class="icon"><use href="#i-cpu"></use></svg></span>
+            <span class="float-text"><small class="mono">MODEL</small><strong>Parakeet V3</strong></span>
+            <span class="float-status"><svg class="icon"><use href="#i-check"></use></svg> Downloaded</span>
+          </div>
+          <div class="float-card float-card--offline">
+            <span class="float-ping"></span>
+            <span class="mono">LOCAL / OFFLINE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="container ticker-inner">
+        <span>DOWNLOAD</span><i></i>
+        <span>INSTALL</span><i></i>
+        <span>PERMISSIONS</span><i></i>
+        <span>MODEL</span><i></i>
+        <span>SHORTCUT</span><i></i>
+        <span>OFFLINE TEST</span>
+      </div>
+    </div>
+
+    <section class="section section--paper" id="what" aria-labelledby="what-title">
+      <div class="grid-lines grid-lines--light" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <p class="eyebrow eyebrow--dark"><span>01</span> The app</p>
+            <h2 class="display" id="what-title">Your voice becomes text, <em>right where you type.</em></h2>
+          </div>
+          <p class="lead">Handy is a desktop speech-to-text app. Press a shortcut, speak, and release. Handy transcribes your words on your own computer and pastes them into the text field you were already using.</p>
+        </div>
+
+        <div class="flow-grid">
+          <article class="flow-card reveal">
+            <div class="flow-top"><span class="mono">01</span><span class="flow-icon"><svg class="icon" aria-hidden="true"><use href="#i-keyboard"></use></svg></span></div>
+            <h3>Press</h3>
+            <p>Use your shortcut. Hold it to record, or tap it if you chose toggle mode.</p>
+          </article>
+          <article class="flow-card reveal">
+            <div class="flow-top"><span class="mono">02</span><span class="flow-icon"><svg class="icon" aria-hidden="true"><use href="#i-mic"></use></svg></span></div>
+            <h3>Speak</h3>
+            <p>Say what you mean in a normal voice. Handy captures the audio on your computer.</p>
+          </article>
+          <article class="flow-card reveal">
+            <div class="flow-top"><span class="mono">03</span><span class="flow-icon"><svg class="icon" aria-hidden="true"><use href="#i-wave"></use></svg></span></div>
+            <h3>Release</h3>
+            <p>Let go, or press again in toggle mode. Handy runs the speech model locally.</p>
+          </article>
+          <article class="flow-card reveal">
+            <div class="flow-top"><span class="mono">04</span><span class="flow-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span></div>
+            <h3>It pastes</h3>
+            <p>Your words land in your notes app, email, document, chat, or editor. Check them, then send.</p>
+          </article>
+        </div>
+
+        <div class="fact-strip reveal">
+          <div class="fact"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg><div><strong>Free and open source</strong><span>MIT licensed. Built in the open.</span></div></div>
+          <div class="fact"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg><div><strong>Offline after setup</strong><span>Download the model once, then transcribe locally.</span></div></div>
+          <div class="fact"><svg class="icon" aria-hidden="true"><use href="#i-cpu"></use></svg><div><strong>Three desktop systems</strong><span>Windows, macOS, and Linux.</span></div></div>
+          <div class="fact"><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg><div><strong>No app account</strong><span>Install Handy and start using it.</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--navy" id="inside" aria-labelledby="inside-title">
+      <div class="grid-lines" aria-hidden="true"></div>
+      <div class="glow glow--top-right" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <p class="eyebrow eyebrow--light"><span>02</span> Inside the PDF</p>
+            <h2 class="display" id="inside-title">Eight steps. <em>One working setup.</em></h2>
+          </div>
+          <p class="lead lead--light">No guessing which file to download or why the microphone is silent. Every step says what to do, what you should see, and what to try when it does not work.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <div class="step-num"><span class="mono">START</span><i></i></div>
+            <h3>Read this first</h3>
+            <p>What the guide does, how long setup takes, what it costs, and what "finished" looks like.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-num"><span class="mono">STEP 01</span><i></i></div>
+            <h3>Download from official sources</h3>
+            <p>Pick the right file for Windows, macOS, or Linux. Use winget or Homebrew only if you want to.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-num"><span class="mono">STEP 02</span><i></i></div>
+            <h3>Install and launch</h3>
+            <p>Plain instructions for each system, including `.deb`, AppImage, and RPM on Linux.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-num"><span class="mono">STEP 03</span><i></i></div>
+            <h3>Grant permissions</h3>
+            <p>Microphone access, macOS Accessibility, and Windows microphone privacy. How to fix a missed prompt.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-num"><span class="mono">STEP 04</span><i></i></div>
+            <h3>Choose a model</h3>
+            <p>Parakeet V3, Whisper, or a lighter option. A clear pick for most people, plus when to choose another.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-num"><span class="mono">STEP 05</span><i></i></div>
+            <h3>Set your shortcut</h3>
+            <p>Push-to-talk or toggle mode, a key combo that fits your hands, and fixes for common key problems.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-num"><span class="mono">STEP 06</span><i></i></div>
+            <h3>Test it offline</h3>
+            <p>Turn off Wi-Fi, open a notes app, speak, and release. A checkpoint proves the whole chain works.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-num"><span class="mono">STEP 07</span><i></i></div>
+            <h3>Tune useful settings</h3>
+            <p>Audio feedback, overlay, paste methods, paste delay, and the Linux tools that make pasting reliable.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-num"><span class="mono">STEP 08</span><i></i></div>
+            <h3>Install a model manually</h3>
+            <p>Exact file names, download links, and folders for blocked networks, proxies, or failed downloads.</p>
+          </article>
+        </div>
+
+        <div class="inside-extra reveal">
+          <div class="inside-extra-copy">
+            <span class="mono">ALSO INSIDE</span>
+            <p>A troubleshooting table for the problems that stop a setup, a plain-English privacy note, and a final checklist you can tick off.</p>
+          </div>
+          <a class="btn btn-primary" href="#get-the-guide" data-checkout data-pocketsflow-checkout>
+            <span>Get the setup guide</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper section--preview" id="preview" aria-labelledby="preview-title">
+      <div class="grid-lines grid-lines--light" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow eyebrow--dark"><span>03</span> A look at the steps</p>
+          <h2 class="display" id="preview-title">The install, <em>made visible.</em></h2>
+          <p class="lead lead--center">These are UI mockups, not screenshots. They show the three checks that matter: shortcut set, model downloaded, and text pasted with Wi-Fi off.</p>
+        </div>
+
+        <div class="demo-grid">
+          <article class="demo reveal">
+            <div class="demo-label"><span class="mono">01 / SHORTCUT</span><span class="demo-check"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> SET</span></div>
+            <div class="app-window" aria-hidden="true">
+              <div class="mock-bar"><div class="mock-dots"><span></span><span></span><span></span></div><span class="mono mock-path">HANDY / SETTINGS</span></div>
+              <div class="app-shell">
+                <aside class="app-side">
+                  <span class="app-side-title">handy</span>
+                  <span class="app-nav is-active">General</span>
+                  <span class="app-nav">Models</span>
+                  <span class="app-nav">Advanced</span>
+                  <span class="app-nav">About</span>
+                </aside>
+                <div class="app-main">
+                  <div class="app-screen-title">General</div>
+                  <div class="app-block">
+                    <span class="app-label">Transcribe shortcut</span>
+                    <div class="keycaps"><kbd>Ctrl</kbd><span>+</span><kbd>Space</kbd></div>
+                    <small class="app-help">Option + Space on macOS</small>
+                  </div>
+                  <div class="app-setting">
+                    <div><strong>Push to talk</strong><small>Hold to record, release to stop.</small></div>
+                    <span class="switch is-on"></span>
+                  </div>
+                  <div class="app-setting">
+                    <div><strong>Audio feedback</strong><small>Sound when recording starts and stops.</small></div>
+                    <span class="switch is-on"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="demo-copy">Set the keys. Choose hold or toggle. Leave audio feedback on while you learn.</p>
+          </article>
+
+          <article class="demo reveal">
+            <div class="demo-label"><span class="mono">02 / MODEL</span><span class="demo-check"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> DOWNLOADED</span></div>
+            <div class="app-window" aria-hidden="true">
+              <div class="mock-bar"><div class="mock-dots"><span></span><span></span><span></span></div><span class="mono mock-path">HANDY / SETTINGS</span></div>
+              <div class="app-shell">
+                <aside class="app-side">
+                  <span class="app-side-title">handy</span>
+                  <span class="app-nav">General</span>
+                  <span class="app-nav is-active">Models</span>
+                  <span class="app-nav">Advanced</span>
+                  <span class="app-nav">About</span>
+                </aside>
+                <div class="app-main">
+                  <div class="app-screen-title">Models</div>
+                  <div class="model-row is-selected">
+                    <span class="radio"></span>
+                    <div class="model-info"><strong>Parakeet V3</strong><small>Recommended. 25 languages.</small></div>
+                    <div class="model-end"><span class="model-size">478 MB</span><span class="state">Downloaded</span></div>
+                  </div>
+                  <div class="model-row">
+                    <span class="radio"></span>
+                    <div class="model-info"><strong>Parakeet Unified EN 0.6B</strong><small>English. Fast.</small></div>
+                    <div class="model-end"><span class="model-size">731 MB</span><span class="state state--idle">Download</span></div>
+                  </div>
+                  <div class="model-row">
+                    <span class="radio"></span>
+                    <div class="model-info"><strong>Whisper Small</strong><small>99+ languages.</small></div>
+                    <div class="model-end"><span class="model-size">487 MB</span><span class="state state--idle">Download</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="demo-copy">Download one model. Parakeet V3 is the pick for most people. You can change it later.</p>
+          </article>
+
+          <article class="demo reveal">
+            <div class="demo-label"><span class="mono">03 / OFFLINE TEST</span><span class="demo-check demo-check--orange"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> PASSED</span></div>
+            <div class="app-window app-window--note" aria-hidden="true">
+              <div class="mock-bar"><div class="mock-dots"><span></span><span></span><span></span></div><span class="mono mock-path">NOTES / OFFLINE TEST</span><span class="mock-chip mock-chip--warn"><i></i> WI-FI OFF</span></div>
+              <div class="note-main">
+                <div class="note-paper">
+                  <span class="mono note-kicker">QUICK NOTE</span>
+                  <p>This note was written offline, with Wi-Fi turned off.<span class="caret"></span></p>
+                  <div class="mock-result"><svg class="icon"><use href="#i-check"></use></svg> Pasted from your voice</div>
+                </div>
+                <div class="note-bottom">
+                  <span class="mock-hold mock-hold--small"><svg class="icon"><use href="#i-mic"></use></svg> HOLD</span>
+                  <span class="note-listening"><i></i> Listening...</span>
+                  <span class="mock-keys"><kbd>Ctrl</kbd><span>+</span><kbd>Space</kbd></span>
+                </div>
+              </div>
+            </div>
+            <p class="demo-copy">Turn off Wi-Fi. Open a notes app. Speak, release, and watch the sentence appear.</p>
+          </article>
+        </div>
+
+        <p class="mock-note reveal">UI mockups, not screenshots. Labels follow Handy v0.10.3. New releases may move a setting or change a label.</p>
+      </div>
+    </section>
+
+    <section class="section section--navy" id="fit" aria-labelledby="fit-title">
+      <div class="grid-lines" aria-hidden="true"></div>
+      <div class="glow glow--left" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <p class="eyebrow eyebrow--light"><span>04</span> Who it helps</p>
+            <h2 class="display" id="fit-title">Built for people who <em>write all day.</em></h2>
+          </div>
+          <p class="lead lead--light">If you already type the same kind of messages, notes, and prompts all day, voice input can take the first draft off your hands. You still edit. That is the point.</p>
+        </div>
+
+        <div class="persona-grid">
+          <article class="persona-card reveal">
+            <span class="mono persona-tag">01 / THE EMAIL WRITER</span>
+            <h3>The inbox novelist.</h3>
+            <p>You write long replies all day and want the first draft out of your head faster than your fingers can type it.</p>
+          </article>
+          <article class="persona-card reveal">
+            <span class="mono persona-tag">02 / THE TALK-IT-THROUGH THINKER</span>
+            <h3>You draft by talking.</h3>
+            <p>You talk through essays, research notes, or a plan before you write it. Let Handy put that thinking on screen.</p>
+          </article>
+          <article class="persona-card reveal">
+            <span class="mono persona-tag">03 / THE KEYBOARD NATIVE</span>
+            <h3>You live in your editor.</h3>
+            <p>You want voice input in your editor, terminal, or chat app without switching to a separate transcription window.</p>
+          </article>
+          <article class="persona-card reveal">
+            <span class="mono persona-tag">04 / THE PRIVACY-MINDED USER</span>
+            <h3>Local is the whole point.</h3>
+            <p>You want speech-to-text that runs on your computer, even with Wi-Fi off. No cloud account is needed for the core app.</p>
+          </article>
+        </div>
+
+        <div class="fit-grid">
+          <div class="fit-panel fit-panel--yes reveal">
+            <h3><span class="fit-badge fit-badge--yes">A GOOD FIT</span> Pick up the guide if you want to:</h3>
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Dictate emails, notes, documents, prompts, or chat messages on Windows, macOS, or Linux.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Follow exact steps with checkpoints, not a pile of settings to decode.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Get through the permission prompts, model download, and offline test in one sitting.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Keep a fix-it guide nearby for the day your shortcut or paste stops working.</span></li>
+            </ul>
+          </div>
+          <div class="fit-panel fit-panel--no reveal">
+            <h3><span class="fit-badge fit-badge--no">LOOK ELSEWHERE</span> This is not the right tool if you need:</h3>
+            <ul class="cross-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg><span>Live captions while someone speaks. Handy records a segment, then transcribes it.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg><span>System audio, video calls, or YouTube transcripts. Handy transcribes microphone input.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg><span>A fully hands-free formatting workflow. You still check and edit what gets pasted.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper section--why" id="why" aria-labelledby="why-title">
+      <div class="grid-lines grid-lines--light" aria-hidden="true"></div>
+      <div class="container why-grid">
+        <div class="why-intro reveal">
+          <p class="eyebrow eyebrow--dark"><span>05</span> Why this guide</p>
+          <h2 class="display" id="why-title">One path. <em>No loose ends.</em></h2>
+          <p class="lead">Handy is simple when it works. The friction is in the setup: which download, which permission, which model, which paste method. This guide handles those decisions for you.</p>
+          <aside class="independent-note">
+            <span class="mono">INDEPENDENT BY DESIGN</span>
+            <p>This guide is written by Repo to Revenue. It is not made, sponsored, or endorsed by Handy.</p>
+          </aside>
+        </div>
+
+        <ol class="reason-list">
+          <li class="reason reveal">
+            <span class="reason-num mono">01</span>
+            <div><h3>It starts at the download page.</h3><p>You get the exact file pattern for your operating system and CPU, so you do not download a signature, a source archive, or the wrong build.</p></div>
+          </li>
+          <li class="reason reveal">
+            <span class="reason-num mono">02</span>
+            <div><h3>It explains the permission prompts.</h3><p>You learn why Handy asks for the microphone and Accessibility access, where those switches live, and how to recover if you clicked "Don't Allow."</p></div>
+          </li>
+          <li class="reason reveal">
+            <span class="reason-num mono">03</span>
+            <div><h3>It stays honest about limits.</h3><p>Windows administrator apps, Linux display servers, blocked model downloads, and macOS keyboard quirks all get a plain explanation before they surprise you.</p></div>
+          </li>
+          <li class="reason reveal">
+            <span class="reason-num mono">04</span>
+            <div><h3>It ends with a test, not a promise.</h3><p>Turn off Wi-Fi. Say one real sentence. Watch it paste into a notes app. If that works, you have a setup you can trust.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--navy" id="faq" aria-labelledby="faq-title">
+      <div class="grid-lines" aria-hidden="true"></div>
+      <div class="glow glow--bottom-right" aria-hidden="true"></div>
+      <div class="container faq-grid">
+        <div class="faq-intro reveal">
+          <p class="eyebrow eyebrow--light"><span>06</span> Questions</p>
+          <h2 class="display" id="faq-title">Before you <em>download.</em></h2>
+          <p class="lead lead--light">Short answers to the things people ask before they buy a setup guide.</p>
+          <a class="text-link text-link--light faq-link" href="#get-the-guide" data-checkout data-pocketsflow-checkout>
+            Get the setup guide
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary><span>Is Handy really free?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Yes. Handy is free and open source under the MIT license. This setup guide is a separate PDF from Repo to Revenue. The Pocketsflow checkout page shows the current guide price before you pay.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary><span>Do I need an account on this site?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>No. There is no login and no account system here. Every "Get the setup guide" link takes you to the Pocketsflow product checkout. After payment, Pocketsflow delivers the PDF on the thank-you page and by email.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary><span>Does Handy work offline?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Yes, after the app and a speech model are downloaded. The first download needs an internet connection. After that, transcription runs on your computer, even with Wi-Fi off. Step 6 of the guide has you test exactly that.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary><span>Which computers does the guide cover?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Windows, macOS, and Linux. You need a working microphone and enough free disk space for the app and one model. The guide names the right installer for each system and covers Linux paste tools and permissions for macOS and Windows.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary><span>Do I need to be technical?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>No. The guide uses plain English, exact menu names, and copy-ready commands for the Linux and manual-install steps. If you can install an app and follow a checklist, you can work through it.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary><span>What happens to my voice and transcripts?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Transcription runs locally on your computer. Handy's core app does not need a cloud account. If you later turn on the optional AI post-processing feature with a cloud provider, the transcript is sent to that provider. The guide explains that switch clearly, and you can finish setup without ever turning it on.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary><span>Is this an official Handy product?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>No. This is an independent guide from Repo to Revenue. It is not affiliated with or endorsed by Handy. Handy itself is available for free from its official GitHub releases page and handy.computer.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary><span>How long does setup take?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Plan for about 20 to 30 minutes, including the model download. Your internet speed and how familiar you are with your computer will change that. Once it is set up, daily use is just a shortcut, a sentence, and a release.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cta" id="get-the-guide" aria-labelledby="cta-title">
+      <div class="grid-lines grid-lines--light" aria-hidden="true"></div>
+      <div class="container">
+        <div class="cta-card reveal">
+          <div class="cta-glow" aria-hidden="true"></div>
+          <div class="cta-content">
+            <p class="eyebrow eyebrow--light"><span>07</span> Get the guide</p>
+            <h2 class="display display--cta" id="cta-title">From blank page to <em>"it just typed that."</em></h2>
+            <p class="cta-copy">One PDF. Eight clear steps. A final test with Wi-Fi off. Everything you need to get Handy working in one sitting, written for normal people with better things to do than debug their keyboard.</p>
+            <div class="cta-actions">
+              <a class="btn btn-primary btn-xl" href="#get-the-guide" data-checkout data-pocketsflow-checkout>
+                <span>Get the setup guide</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </a>
+              <span class="cta-note">Checkout and delivery by Pocketsflow.<br>No account on this site.</span>
+            </div>
+            <ul class="cta-chips" aria-label="Included in the guide">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Windows, macOS, Linux</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Troubleshooting table</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Final checklist</li>
+            </ul>
+          </div>
+          <div class="cta-stamp" aria-hidden="true">
+            <span class="cta-stamp-ring"></span>
+            <span class="mono">PRESS</span>
+            <span class="mono">SPEAK</span>
+            <span class="mono">RELEASE</span>
+            <i></i>
+            <strong>Done.</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand brand--footer" href="#top" aria-label="Repo to Revenue, back to top">
+          <span class="brand-mark" aria-hidden="true">FY<i></i></span>
+          <span class="brand-text"><span>REPO TO REVENUE</span><small>HANDY SETUP GUIDE</small></span>
+        </a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#what">What it is</a>
+          <a href="#inside">What's inside</a>
+          <a href="#preview">Preview</a>
+          <a href="#faq">FAQ</a>
+          <a href="https://github.com/cjpais/Handy" target="_blank" rel="noopener noreferrer">Handy on GitHub</a>
+          <a href="https://handy.computer/docs" target="_blank" rel="noopener noreferrer">Handy docs</a>
+        </nav>
+      </div>
+      <p class="footer-disclaimer">Independent guide. Handy is free and open source under the MIT license. This site is not affiliated with or endorsed by Handy.</p>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Repo to Revenue.</span>
+        <span>Checkout and file delivery by Pocketsflow.</span>
+        <span>Guide edition: December 2026.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

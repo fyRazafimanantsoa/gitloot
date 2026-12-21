@@ -1,0 +1,14 @@
+{
+  "name": "repo-to-revenue-handy-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-page guide site and PDF setup guide for Handy, an independent Repo to Revenue product.",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "build:pdf": "node scripts/build-pdf.mjs",
+    "check": "node scripts/check-site.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.57.0"
+  }
+}
