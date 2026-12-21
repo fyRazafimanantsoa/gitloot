@@ -1,28 +1,36 @@
-# Fy's Repo to Revenue: Handy Setup Guide Bundle
+# Fy's GitLoot: Handy Setup Guide Bundle
 
 A one-page sales site for the **Handy** setup guide. Handy (`cjpais/Handy`) is a free open-source offline speech-to-text app. The guide is independent and is not affiliated with or endorsed by Handy.
 
 ## What is in this project
 
 ```text
-site/                         Static one-page site. This is the folder you deploy.
-  index.html                  All page copy and sections.
-  styles.css                  The full visual system, mobile first.
-  script.js                   Header state, reveal on scroll, no dependencies.
+index.html                    GitLoot landing page.
+styles.css                    GitLoot visual system.
+script.js                     Header state, reveal on scroll, guide list from guides.json.
+guides.json                   Guide list config: slug, title, description, link, status.
+
+guides/handy/                 Handy setup guide (kept at /guides/handy/).
+  index.html                  Handy guide page.
+  styles.css                  Handy visual system.
+  script.js                   Header state, reveal on scroll.
   config.js                   THE ONE PLACE to paste the Pocketsflow checkout URL.
   favicon.svg
-  assets/fonts/               Local Inter Tight and Instrument Serif files. Labels use a system monospace fallback.
+  assets/fonts/               Local Inter Tight and Instrument Serif files.
 
-guide/                        Source for the earlier PDF quick-start draft. Do not deploy this folder.
+assets/fonts/                 Shared fonts for the GitLoot landing page.
+brand/                        YouTube avatar and banner PNGs.
+
+guide/                        Source for the PDF quick-start draft. Do not deploy this folder.
   handy-setup-guide.html      18 hand-laid A4 pages.
   guide.css                   Print stylesheet.
   assets/fonts/               Local font copies for the PDF build.
 
 deliverables/                 Do not deploy this folder.
-  Handy-Setup-Guide.pdf       An earlier quick-start draft PDF. Fy supplies the final PDF separately.
+  Handy-Setup-Guide.pdf       Quick-start draft PDF. Fy supplies the final PDF separately.
 
 scripts/
-  serve.mjs                   Tiny static server for site/ on port 3000.
+  serve.mjs                   Tiny static server for the project root on port 3000.
   build-pdf.mjs               Renders the guide HTML to the A4 PDF and checks overflow.
   check-site.mjs              Checks CTA URLs, layout widths, FAQ, and saves screenshots.
 
@@ -33,7 +41,7 @@ The site never links to the PDF. Fy uploads the PDF to Pocketsflow, and Pocketsf
 
 ## 1. Pocketsflow checkout URL
 
-The live checkout URL is already set in **`site/config.js`**:
+The live checkout URL is already set in **`guides/handy/config.js`**:
 
 ```js
 var CONFIG = {
@@ -41,7 +49,7 @@ var CONFIG = {
 };
 ```
 
-`site/config.js` is the only place the URL lives. Every **"Get the setup guide"** link is a normal `<a>` tag with `data-checkout data-pocketsflow-checkout`. `config.js` sets each link's `href` to `CHECKOUT_URL` when the page loads, and adds `data-pocketsflow-checkout`.
+`guides/handy/config.js` is the only place the URL lives. Every **"Get the setup guide"** link is a normal `<a>` tag with `data-checkout data-pocketsflow-checkout`. `config.js` sets each link's `href` to `CHECKOUT_URL` when the page loads, and adds `data-pocketsflow-checkout`.
 
 The Pocketsflow embed script is included once in `site/index.html`:
 
@@ -54,14 +62,14 @@ Script order in `<head>` is `config.js`, then `script.js`, then the Pocketsflow 
 - There is no checkout code, no payment form, and no account system on this site.
 - The site check confirms that every CTA uses the same constant and that the embed script appears once. It does not confirm that the Pocketsflow URL is live, so click one CTA after deploying.
 
-If Fy changes the product checkout URL, update only `site/config.js` and redeploy `site/`.
+If Fy changes the product checkout URL, update only `guides/handy/config.js` and redeploy `site/`.
 
 ## 2. Set up Pocketsflow
 
 1. In Pocketsflow, create a new product and choose the **File** product type.
 2. Upload the final guide PDF that Fy supplies. The included `deliverables/Handy-Setup-Guide.pdf` is an earlier quick-start draft, not the final guide.
 3. Set the price and product details in Pocketsflow. The site deliberately does not show a price.
-4. Copy the product's checkout URL and keep it in `site/config.js`.
+4. Copy the product's checkout URL and keep it in `guides/handy/config.js`.
 5. Complete a test checkout to confirm that the PDF is available on the thank-you page and is sent by email.
 
 No custom payment, account, or file-delivery code is needed. Pocketsflow handles checkout and delivery.
@@ -85,7 +93,7 @@ The check:
 
 - opens the site at `1440x1000` and `390x844`
 - confirms there are no horizontal overflows
-- confirms every "Get the setup guide" link is a checkout link using the constant in `site/config.js`
+- confirms every "Get the setup guide" link is a checkout link using the constant in `guides/handy/config.js`
 - confirms the site does not link to a PDF
 - checks for console errors, failed requests, and em dashes in visible copy
 - opens a FAQ item to confirm the native `<details>` element works
@@ -104,12 +112,12 @@ Examples:
 
 Before publishing, confirm:
 
-1. `site/config.js` contains the real Pocketsflow checkout URL, not the placeholder.
+1. `guides/handy/config.js` contains the real Pocketsflow checkout URL, not the placeholder.
 2. The `site/` folder is the deploy root. `deliverables/`, `guide/`, `scripts/`, and `README.md` are not uploaded.
 3. A click on "Get the setup guide" opens the Pocketsflow checkout in a new tab.
 4. After a test payment, the PDF appears on the Pocketsflow thank-you page and arrives by email.
 
-After changing `site/config.js` or any site file, redeploy `site/`. If the host caches aggressively, purge the cache or trigger a new deployment.
+After changing `guides/handy/config.js` or any site file, redeploy `site/`. If the host caches aggressively, purge the cache or trigger a new deployment.
 
 ## 5. The PDF
 
@@ -146,4 +154,4 @@ Verified in December 2026 against:
 - https://github.com/cjpais/Handy/releases (v0.10.3 was the latest release at the time)
 - https://handy.computer/docs and its Models, Linux Setup, General, Advanced, Paste Methods, Post-Processing, Troubleshooting, Debug, FAQ, and About pages
 
-Handy is free and open source under the MIT license. The guide is an independent product from Repo to Revenue.
+Handy is free and open source under the MIT license. The guide is an independent product from GitLoot.

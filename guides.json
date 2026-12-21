@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "handy",
+    "title": "Handy Setup Guide",
+    "description": "Set up Handy, the free open-source offline speech-to-text app for Windows, macOS, and Linux. Eight clear steps, from first download to a real offline test.",
+    "link": "/guides/handy/",
+    "status": "live"
+  },
+  {
+    "slug": "coming-soon",
+    "title": "More guides coming soon",
+    "description": "We are testing the next free repos now. New step-by-step guides land here as they pass the test.",
+    "link": "#",
+    "status": "soon"
+  }
+]

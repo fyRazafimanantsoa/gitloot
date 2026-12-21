@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitLoot | Find free repos that pay off</title>
+  <meta name="description" content="GitLoot finds hidden or underrated free open-source GitHub repos and gives plain step-by-step guides for making money, saving time, or helping a small team.">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="icon" href="guides/handy/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-tight-normal-400-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="GitLoot, back to top">
+        <span class="brand-mark" aria-hidden="true"><img src="brand/gitloot-avatar.png" alt="" onerror="this.style.display='none'"></span>
+        <span class="brand-text"><span>GITLOOT</span><small>FIND REPOS THAT PAY OFF</small></span>
+      </a>
+      <nav class="header-nav" aria-label="Primary">
+        <a href="#what">What it is</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#guides">Guides</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://youtube.com/@gitloot" target="_blank" rel="noopener noreferrer" aria-label="GitLoot on YouTube">YouTube</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary btn-nav" href="#guides">
+          <span>Browse guides</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero section--navy" aria-labelledby="hero-title">
+      <div class="grid-lines" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><span>GITLOOT</span><i></i> FIELD GUIDE 00</p>
+          <h1 id="hero-title" class="display display-xl">Find the free repos<em>that actually pay off.</em></h1>
+          <p class="hero-lede">GitLoot hunts down hidden or underrated open-source projects on GitHub and writes plain step-by-step guides for using them to make money, save time, or help a small team. No fluff. No fake proof. Just repos that work.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="/guides/handy/">
+              <span>See the Handy guide</span>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#guides">
+              <span>Browse guides</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero-mascot" aria-hidden="true">
+          <!-- Mascot: branch-critter shopkeeper presenting a glowing repo box -->
+          <svg viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitLoot mascot">
+            <defs>
+              <radialGradient id="boxglow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#64a0ff" stop-opacity="0.9"/>
+                <stop offset="60%" stop-color="#1e3c8c" stop-opacity="0.5"/>
+                <stop offset="100%" stop-color="#0E1B3F" stop-opacity="0"/>
+              </radialGradient>
+              <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="6" result="b"/>
+                <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+            <!-- shop counter -->
+            <rect x="60" y="290" width="300" height="26" rx="6" fill="#1B1C20" stroke="#f4f1ea" stroke-opacity="0.25" stroke-width="2"/>
+            <rect x="80" y="316" width="16" height="70" rx="4" fill="#1B1C20" stroke="#f4f1ea" stroke-opacity="0.25" stroke-width="2"/>
+            <rect x="324" y="316" width="16" height="70" rx="4" fill="#1B1C20" stroke="#f4f1ea" stroke-opacity="0.25" stroke-width="2"/>
+            <!-- glowing repo box on counter -->
+            <ellipse cx="210" cy="275" rx="70" ry="18" fill="url(#boxglow)" opacity="0.7"/>
+            <rect x="175" y="235" width="70" height="50" rx="8" fill="#0E1B3F" stroke="#64a0ff" stroke-width="2" filter="url(#glow)"/>
+            <rect x="190" y="248" width="40" height="6" rx="3" fill="#f4f1ea" opacity="0.85"/>
+            <rect x="190" y="260" width="28" height="6" rx="3" fill="#f4f1ea" opacity="0.5"/>
+            <!-- critter body -->
+            <circle cx="210" cy="170" r="78" fill="#1B1C20" stroke="#f4f1ea" stroke-opacity="0.3" stroke-width="2"/>
+            <!-- branch horns -->
+            <path d="M170 110 Q150 80 135 95" stroke="#f4f1ea" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M170 110 Q185 75 200 90" stroke="#f4f1ea" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M250 110 Q265 75 280 90" stroke="#f4f1ea" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M250 110 Q270 80 285 95" stroke="#f4f1ea" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <!-- eyes -->
+            <circle cx="188" cy="165" r="9" fill="#f4f1ea"/>
+            <circle cx="232" cy="165" r="9" fill="#f4f1ea"/>
+            <circle cx="190" cy="167" r="4" fill="#0A0A0B"/>
+            <circle cx="234" cy="167" r="4" fill="#0A0A0B"/>
+            <!-- smile -->
+            <path d="M192 195 Q210 210 228 195" stroke="#f4f1ea" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <!-- arms presenting box -->
+            <path d="M140 200 Q160 240 185 250" stroke="#f4f1ea" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M280 200 Q260 240 235 250" stroke="#f4f1ea" stroke-width="3" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT IT IS -->
+    <section class="section section--charcoal" id="what" aria-labelledby="what-title">
+      <div class="container">
+        <p class="eyebrow" style="margin-bottom:16px"><span>01</span><i></i> What GitLoot does</p>
+        <h2 id="what-title" class="display display-lg" style="margin-bottom:16px">A repo is free.<em> Knowing what to do with it is not.</em></h2>
+        <p style="max-width:720px;color:var(--muted);font-size:17px;line-height:1.6;margin-bottom:40px">
+          GitHub is full of tools that could save you hours or earn you money. Most of them sit there, unread. GitLoot finds the ones worth your time, tests them, and writes a plain setup guide so you can use them the same day.
+        </p>
+
+        <div class="card-grid card-grid--3">
+          <article class="card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="3"/></svg></div>
+            <p class="card-tag">Benefit 01</p>
+            <h3>Make money</h3>
+            <p>Find repos you can turn into a service, a product, or a paid workflow for clients. Clear steps, no hype.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <p class="card-tag">Benefit 02</p>
+            <h3>Save time</h3>
+            <p>Cut hours off boring work with tools that already exist. Setup guides written for normal people.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15v-4M12 15V9M16 15v-6"/></svg></div>
+            <p class="card-tag">Benefit 03</p>
+            <h3>Help a small team</h3>
+            <p>Give a two-person team the tools a big company pays for, at zero software cost.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section section--black" id="benefits" aria-labelledby="steps-title">
+      <div class="container">
+        <p class="eyebrow" style="margin-bottom:16px"><span>02</span><i></i> How it works</p>
+        <h2 id="steps-title" class="display display-lg" style="margin-bottom:32px">Three steps.<em> No guesswork.</em></h2>
+        <div class="steps">
+          <div class="step reveal">
+            <span class="step-num">STEP 01</span>
+            <h3>We find a hidden repo</h3>
+            <p>We scan GitHub for free, open-source projects that solve a real problem and get ignored.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-num">STEP 02</span>
+            <h3>We test it</h3>
+            <p>We install it, break it, and write down what actually works. No marketing copy.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-num">STEP 03</span>
+            <h3>We write the plain guide</h3>
+            <p>You get a clear setup guide with exact steps, so you can use the repo the same day.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED GUIDE -->
+    <section class="section section--paper" id="featured" aria-labelledby="featured-title">
+      <div class="container">
+        <p class="eyebrow eyebrow--light" style="margin-bottom:16px"><span>03</span><i></i> Featured guide</p>
+        <div class="featured reveal">
+          <div>
+            <span class="featured-badge">LIVE NOW</span>
+            <h2 id="featured-title">Handy Setup Guide</h2>
+            <p>Set up Handy, the free open-source offline speech-to-text app, on Windows, macOS, or Linux. Eight clear steps, from first download to a real test with Wi-Fi off.</p>
+            <div class="featured-meta">
+              <span>PDF guide</span>
+              <span>Windows, macOS, Linux</span>
+              <span>20 to 30 minutes</span>
+            </div>
+            <a class="btn btn-primary btn-lg" href="/guides/handy/">
+              <span>See the Handy guide</span>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <div style="background:var(--paper-deep);border-radius:14px;padding:28px;border:1px solid var(--line-light);">
+            <p style="font-family:var(--mono);font-size:11px;letter-spacing:0.14em;color:var(--muted-dark);margin-bottom:12px;">INSIDE THE GUIDE</p>
+            <ul style="margin:0;padding-left:18px;color:var(--muted-dark);font-size:15px;line-height:1.7;">
+              <li>Pick the right installer for your system</li>
+              <li>Download a speech model offline</li>
+              <li>Set a hotkey and test in any app</li>
+              <li>Troubleshooting table and final checklist</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GUIDES LIST -->
+    <section class="section section--charcoal" id="guides" aria-labelledby="guides-title">
+      <div class="container">
+        <p class="eyebrow" style="margin-bottom:16px"><span>04</span><i></i> Guides</p>
+        <h2 id="guides-title" class="display display-lg" style="margin-bottom:24px">Browse the guides.<em> More on the way.</em></h2>
+        <div class="guide-list" id="guide-list">
+          <article class="guide-item">
+            <span class="status status--live">Live</span>
+            <h3>Handy Setup Guide</h3>
+            <p>Set up Handy, the free open-source offline speech-to-text app for Windows, macOS, and Linux.</p>
+            <a href="/guides/handy/">Open guide <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="guide-item">
+            <span class="status status--soon">Coming soon</span>
+            <h3>More guides coming soon</h3>
+            <p>We are testing the next free repos now. New step-by-step guides land here as they pass the test.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HONEST NOTE -->
+    <section class="section section--black" id="honest" aria-labelledby="honest-title">
+      <div class="container">
+        <div class="note reveal">
+          <h2 id="honest-title">An honest note</h2>
+          <p>The repos are free and open source. The guides are paid and independent. You are paying for the time it took to find, test, and write the guide, not for the software.</p>
+          <ul>
+            <li>Every repo we feature is free to download and use.</li>
+            <li>We are not affiliated with or endorsed by any repo author.</li>
+            <li>Guides are delivered by Pocketsflow after checkout.</li>
+            <li>No account is needed on this site.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--charcoal" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <p class="eyebrow" style="margin-bottom:16px"><span>05</span><i></i> FAQ</p>
+        <h2 id="faq-title" class="display display-lg" style="margin-bottom:32px">Questions.<em> Straight answers.</em></h2>
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary><span>Are the repos really free?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Yes. Every repo we feature is free and open source. You can download and use them without paying us or the authors.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary><span>Why are the guides paid?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>You pay for the work of finding, testing, and writing a clear guide. The software itself stays free.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary><span>Is GitLoot affiliated with the repos?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>No. GitLoot is independent. We are not affiliated with or endorsed by any repo author or project.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary><span>Do I need an account?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>No. There is no login and no account system here. Checkout and delivery run through Pocketsflow.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary><span>How do I get a guide?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Open a guide page and follow its checkout link. Pocketsflow handles payment and delivers the PDF.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand brand--footer" href="#top" aria-label="GitLoot, back to top">
+          <span class="brand-mark" aria-hidden="true"><img src="brand/gitloot-avatar.png" alt="" onerror="this.style.display='none'"></span>
+          <span class="brand-text"><span>GITLOOT</span><small>FIND REPOS THAT PAY OFF</small></span>
+        </a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#what">What it is</a>
+          <a href="#benefits">Benefits</a>
+          <a href="#guides">Guides</a>
+          <a href="#faq">FAQ</a>
+          <a href="https://youtube.com/@gitloot" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+      <p class="footer-disclaimer">Independent guides. Repos are free and open source. GitLoot is not affiliated with or endorsed by any repo author.</p>
+      <div class="footer-bottom">
+        <span>&copy; 2026 GitLoot.</span>
+        <span>Checkout and file delivery by Pocketsflow.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

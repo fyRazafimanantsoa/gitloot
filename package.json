@@ -1,8 +1,8 @@
 {
-  "name": "repo-to-revenue-handy-guide",
+  "name": "gitloot",
   "version": "1.0.0",
   "private": true,
-  "description": "One-page guide site and PDF setup guide for Handy, an independent Repo to Revenue product.",
+  "description": "GitLoot marketing landing page with the Handy setup guide.",
   "scripts": {
     "serve": "node scripts/serve.mjs",
     "build:pdf": "node scripts/build-pdf.mjs",
