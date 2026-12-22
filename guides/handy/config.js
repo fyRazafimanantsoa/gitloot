@@ -10,7 +10,7 @@
   "use strict";
 
   var CONFIG = {
-    CHECKOUT_URL: "https://doorstep.pocketsflow.com/checkout?productId=6b295aaeee36ff2c61386d92"
+    CHECKOUT_URL: "https://gitloot.pocketsflow.com/checkout?productId=6b2a0a939be15dedbab552aa"
   };
 
   window.GITLOOT_CONFIG = CONFIG;
